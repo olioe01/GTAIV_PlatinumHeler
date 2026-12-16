@@ -11,20 +11,23 @@ Lokálisan futó, MapGenie-stílusú interaktív térkép a **GTA IV: Complete E
 
 ```bash
 npm install
-# tedd a saját térképképedet ide:  public/map/liberty-city.jpg
 npm run dev          # http://localhost:5173
 ```
+
+Az `npm run dev` első indításkor automatikusan letölti a Liberty City térképet a `whampson/pigeon-locator` repóból (`Map_Blue_3072x2304.jpg`, rögzített commit) a `public/map/liberty-city.jpg` helyre. Erre a képre a pigeon-locator világ→pixel transzformációja pontos, **kalibrálni nem kell**.
+Ha saját képet akarsz, tedd a helyére: ha a fájl már létezik, nem írja felül. A kalibráló mód csak saját képhez kell. Az `npm run map` paranccsal újratöltheted az alap térképet.
 
 Egyéb parancsok:
 
 | parancs | mit csinál |
 |---|---|
+| `npm run map` | (újra)letölti az alap térképképet |
 | `npm run collect` | újra kigyűjti a markereket (klónozza a forrásrepókat a `scripts/.cache`-be) → `public/data/markers.json`, `public/data/zones.json` |
 | `node scripts/collect.mjs --offline` | ugyanez a meglévő cache-ből |
 | `npm test` | savegame-parser, affin illesztés és markers.json tesztek |
 | `npm run build && npm run preview` | statikus build a `dist/` mappába |
 
-> A `public/map/liberty-city.jpg` a `.gitignore`-ban van, mert a játék térképe Rockstar-anyag. Ne kerüljön publikus repóba.
+> A `public/map/liberty-city.jpg` a `.gitignore`-ban van: a játék térképéből készült, ezért csak helyben töltődik le, a repóba nem kerül.
 > Kép nélkül is működik: ilyenkor a játék saját kerület-dobozaiból (`info.zon`) rajzol egy sematikus térképet.
 
 ## Használat
@@ -33,7 +36,7 @@ Egyéb parancsok:
 - **Popup**: név, kategória, leírás (kerület + hely), világkoordináta, forrás-link, **Found** checkbox. A megtalált marker halvány lesz és zöld pipát kap.
 - **Mélylink**: `http://localhost:5173/#m=pigeon-042`. Ráközelít a markerre és megnyitja a popupját. Megnyitott popupnál az URL magától frissül.
 - **Export JSON / Import JSON**: a haladás (és a kalibráció) mentése/visszatöltése.
-- **Import savegame**: válaszd ki az `SGTA4xx` fájlt
+- **Import savegame**: kattints a gombra, vagy **húzd rá a mentésfájlt a térképre** (az exportált `.json` is behúzható). A mentés helye:
   (`%USERPROFILE%\Documents\Rockstar Games\GTA IV\Profiles\<id>\`; Proton alatt: `…/steamapps/compatdata/12210/pfx/drive_c/users/steamuser/Documents/Rockstar Games/GTA IV/Profiles/<id>/`).
   - IV mentés: a 200 galamb + az 50 stunt jump állapota.
   - TLAD / TBoGT mentés: az 50 sirály állapota.

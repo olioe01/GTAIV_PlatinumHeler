@@ -70,6 +70,7 @@ async function boot() {
     const { w, h } = imageSize
     const bounds = L.latLngBounds([[-h, 0], [0, w]])
     L.imageOverlay(MAP_URL, bounds).addTo(map)
+    matchBackground(MAP_URL)
     map.fitBounds(bounds)
     map.setMaxBounds(bounds.pad(0.5))
     calibration = store.loadCalibration() ?? (await loadCalibrationFile())
@@ -79,7 +80,7 @@ async function boot() {
     }
     if (!calibration) {
       calibration = { imageWidth: w, imageHeight: h, matrix: pigeonLocatorPreset(w, h), points: [], source: 'preset' }
-      $('#calib-warning').hidden = false
+      $('#calib-warning').hidden = isPigeonLocatorMap()
     }
     matrix = calibration.matrix
   } else {
@@ -124,6 +125,25 @@ async function boot() {
     const [wx, wy] = pixelToWorld(px, py)
     $('#coords').textContent = `X ${wx.toFixed(0)}  Y ${wy.toFixed(0)}`
   })
+}
+
+/** The pigeon-locator map (npm run map) – its preset transform is exact, no calibration needed. */
+function isPigeonLocatorMap() {
+  return imageSize?.w === 3072 && imageSize?.h === 2304
+}
+
+/** Paint the area around the image with its corner colour (the sea), so panning past the edge looks seamless. */
+function matchBackground(url: string) {
+  const img = new Image()
+  img.onload = () => {
+    const c = document.createElement('canvas')
+    c.width = c.height = 1
+    const ctx = c.getContext('2d')!
+    ctx.drawImage(img, 2, 2, 1, 1, 0, 0, 1, 1)
+    const [r, g, b] = ctx.getImageData(0, 0, 1, 1).data
+    $('#map').style.background = `rgb(${r},${g},${b})`
+  }
+  img.src = url
 }
 
 function loadImage(url: string): Promise<{ w: number; h: number } | null> {
@@ -172,7 +192,7 @@ export function reproject(newMatrix: Affine) {
 export function setCalibration(c: Calibration | null) {
   calibration = c
   store.saveCalibration(c && c.source === 'user' ? c : null)
-  $('#calib-warning').hidden = !!c && c.source !== 'preset'
+  $('#calib-warning').hidden = (!!c && c.source !== 'preset') || isPigeonLocatorMap()
   reproject(c ? c.matrix : pigeonLocatorPreset(imageSize!.w, imageSize!.h))
 }
 
@@ -386,6 +406,7 @@ function bindToolbar() {
     refresh()
   }
   $('#import-save').onclick = importSavegame
+  bindDragDrop()
   $('#calibrate').onclick = () => {
     if (!imageSize) return
     startCalibration({ map, imageSize, data, current: calibration, onApply: setCalibration, onPreview: reproject })
@@ -395,7 +416,36 @@ function bindToolbar() {
 // ------------------------------------------------------------------ savegame import
 async function importSavegame() {
   const f = await pickFile('')
-  if (!f) return
+  if (f) await importSaveFile(f)
+}
+
+/** Drag & drop anywhere: a .json is a progress export, anything else is treated as an SGTA4xx savegame. */
+function bindDragDrop() {
+  const overlay = $('#drop-overlay')
+  let depth = 0
+  window.addEventListener('dragenter', (e) => { e.preventDefault(); depth++; overlay.hidden = false })
+  window.addEventListener('dragleave', () => { if (--depth <= 0) { depth = 0; overlay.hidden = true } })
+  window.addEventListener('dragover', e => e.preventDefault())
+  window.addEventListener('drop', async (e) => {
+    e.preventDefault()
+    depth = 0
+    overlay.hidden = true
+    const f = e.dataTransfer?.files?.[0]
+    if (!f) return
+    if (f.name.toLowerCase().endsWith('.json')) {
+      try {
+        const n = importProgress(JSON.parse(await f.text()))
+        buildMarkers()
+        refresh()
+        toast(`Importálva: ${n} megtalált marker.`)
+      } catch (err) {
+        toast(`Import hiba: ${esc((err as Error).message)}`, 7000)
+      }
+    } else await importSaveFile(f)
+  })
+}
+
+async function importSaveFile(f: File) {
   let res
   try {
     res = parseSave(await f.arrayBuffer())

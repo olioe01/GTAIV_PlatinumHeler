@@ -9,7 +9,10 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "collect": "node scripts/collect.mjs",
-    "test": "node --test tests/core.test.mjs"
+    "test": "node --test tests/core.test.mjs",
+    "predev": "node scripts/fetch-map.mjs",
+    "prebuild": "node scripts/fetch-map.mjs",
+    "map": "node scripts/fetch-map.mjs --force"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
