@@ -1,0 +1,7 @@
+node_modules/
+dist/
+scripts/.cache/
+# A térképkép a te saját fájlod (Rockstar-anyag) – ne kerüljön publikus repóba
+public/map/*.jpg
+public/map/*.png
+.DS_Store

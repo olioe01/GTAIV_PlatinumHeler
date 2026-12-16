@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 48'><path d='M18 1C8.6 1 1 8.4 1 17.6 1 29.8 18 47 18 47s17-17.2 17-29.4C35 8.4 27.4 1 18 1z' fill='%23f39c12'/></svg>" />
+    <title>Liberty City 100% – GTA IV completion map</title>
+  </head>
+  <body>
+    <aside id="sidebar">
+      <header>
+        <h1>Liberty City <span>100%</span></h1>
+        <div class="total">
+          <div class="total-row"><span>Összesen</span><span id="total-count">0/0</span><span id="total-pct">0%</span></div>
+          <div class="bar big"><span id="total-bar" class="bar-fill"></span></div>
+        </div>
+      </header>
+
+      <div class="controls">
+        <input id="search" type="search" placeholder="Keresés (név, kerület, leírás)…" autocomplete="off" />
+        <div id="search-results" class="search-results" hidden></div>
+        <div class="row">
+          <button id="show-all">Show all</button>
+          <button id="hide-all">Hide all</button>
+        </div>
+        <label class="switch"><input id="hide-found" type="checkbox" /> <span>Hide found</span></label>
+        <label class="switch"><input id="show-zones" type="checkbox" /> <span>Kerülethatárok</span></label>
+      </div>
+
+      <div id="categories"></div>
+
+      <footer>
+        <button id="import-save" class="primary" title="SGTA4xx fájl a Documents/Rockstar Games/GTA IV/Profiles/… mappából">Import savegame</button>
+        <div class="row">
+          <button id="export">Export JSON</button>
+          <button id="import">Import JSON</button>
+        </div>
+        <div class="row">
+          <button id="calibrate">Kalibrálás</button>
+          <button id="reset" class="danger">Reset</button>
+        </div>
+        <p class="fine">Adatok: nyílt forrású repók (pigeon-locator, gta4-stunt-jump-tracker, GTAIVMissionScripts). Minden marker popupjában ott a forrás.</p>
+      </footer>
+    </aside>
+
+    <main>
+      <div id="map"></div>
+      <div id="calib-warning" class="banner" hidden>
+        A térkép még nincs kalibrálva – a markerek a pigeon-locator alapbeállításával állnak, ami csak hasonló kivágású képnél pontos.
+        Nyomd meg a <b>Kalibrálás</b> gombot.
+      </div>
+      <div id="no-image" class="banner" hidden>
+        Nincs térképkép: tedd a <code>public/map/liberty-city.jpg</code> fájlt a helyére és frissíts. Addig a játék saját kerület-dobozai (info.zon) látszanak sematikus térképként.
+      </div>
+      <div id="coords" class="coords"></div>
+      <div id="toasts"></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

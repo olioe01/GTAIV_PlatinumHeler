@@ -1,0 +1,2372 @@
+{
+ "source": "https://github.com/0x52617665/GTAIVMissionScripts/blob/9d836ff2d955ba2b19048c496f81a0f9eb6c84cb/IV/info.zon.txt",
+ "zones": [
+  {
+   "id": "ZSTEI3",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 795.605,
+   "minY": 776.226,
+   "maxX": 1259.51,
+   "maxY": 1014.76
+  },
+  {
+   "id": "Znorm",
+   "key": "NORMY",
+   "name": "Normandy",
+   "minX": -1313.85,
+   "minY": 374.04,
+   "maxX": -855.416,
+   "maxY": 641.471
+  },
+  {
+   "id": "ZSOHAN1",
+   "key": "STHBO",
+   "name": "South Bohan",
+   "minX": 266.523,
+   "minY": 1341.68,
+   "maxX": 701.523,
+   "maxY": 1516.68
+  },
+  {
+   "id": "ZBOULE2",
+   "key": "BOULE",
+   "name": "Boulevard",
+   "minX": 220.618,
+   "minY": 1818.99,
+   "maxX": 781.36,
+   "maxY": 2206.99
+  },
+  {
+   "id": "Zcgci2",
+   "key": "CASGC",
+   "name": "Castle Garden City",
+   "minX": -659.208,
+   "minY": -481.39,
+   "maxX": -304.118,
+   "maxY": -346.624
+  },
+  {
+   "id": "Zcgci1",
+   "key": "CASGC",
+   "name": "Castle Garden City",
+   "minX": -475.44,
+   "minY": -715.671,
+   "maxX": -304.118,
+   "maxY": -481.39
+  },
+  {
+   "id": "Zchisl1",
+   "key": "CHISL",
+   "name": "Charge Island",
+   "minX": 387.346,
+   "minY": 823.624,
+   "maxX": 723.39,
+   "maxY": 1140.18
+  },
+  {
+   "id": "Zchisl2",
+   "key": "CHISL",
+   "name": "Charge Island",
+   "minX": 438.349,
+   "minY": 578.351,
+   "maxX": 706.969,
+   "maxY": 823.624
+  },
+  {
+   "id": "Zmdw1",
+   "key": "MIDPW",
+   "name": "Middle Park West",
+   "minX": -643.152,
+   "minY": 609.361,
+   "maxX": -381.711,
+   "maxY": 745.696
+  },
+  {
+   "id": "Zvarh",
+   "key": "VASIH",
+   "name": "Varsity Heights",
+   "minX": -702.852,
+   "minY": 906.696,
+   "maxX": -381.711,
+   "maxY": 1191.31
+  },
+  {
+   "id": "Zmidpa",
+   "key": "MIDPA",
+   "name": "Middle Park",
+   "minX": -381.711,
+   "minY": 609.361,
+   "maxX": -31.3146,
+   "maxY": 1191.31
+  },
+  {
+   "id": "Znhol1",
+   "key": "NOHOL",
+   "name": "North Holland",
+   "minX": -690.252,
+   "minY": 1191.31,
+   "maxX": -273.709,
+   "maxY": 1305.98
+  },
+  {
+   "id": "Zehol1",
+   "key": "EAHOL",
+   "name": "East Holland",
+   "minX": -273.709,
+   "minY": 1191.31,
+   "maxX": 153.233,
+   "maxY": 1407.38
+  },
+  {
+   "id": "Znort1",
+   "key": "NORWO",
+   "name": "Northwood",
+   "minX": -606.125,
+   "minY": 1407.38,
+   "maxX": 58.9189,
+   "maxY": 1610.15
+  },
+  {
+   "id": "Zmeat",
+   "key": "TMEQU",
+   "name": "The Meat Quarter",
+   "minX": -883.699,
+   "minY": -139.945,
+   "maxX": -381.724,
+   "maxY": 148.235
+  },
+  {
+   "id": "Zwestm",
+   "key": "WESMI",
+   "name": "Westminster",
+   "minX": -796.099,
+   "minY": 148.235,
+   "maxX": -381.724,
+   "maxY": 361.597
+  },
+  {
+   "id": "Zpurg1",
+   "key": "PUGAT",
+   "name": "Purgatory",
+   "minX": -643.152,
+   "minY": 509.597,
+   "maxX": -381.711,
+   "maxY": 609.361
+  },
+  {
+   "id": "Zeast",
+   "key": "EASON",
+   "name": "Easton",
+   "minX": -31.3146,
+   "minY": -139.945,
+   "maxX": 108.875,
+   "maxY": 148.235
+  },
+  {
+   "id": "Zpres",
+   "key": "THPRES",
+   "name": "Presidents City",
+   "minX": 108.875,
+   "minY": -139.945,
+   "maxX": 343.176,
+   "maxY": 148.235
+  },
+  {
+   "id": "Zhat",
+   "key": "HATGA",
+   "name": "Hatton Gardens",
+   "minX": -31.3146,
+   "minY": 369.954,
+   "maxX": 267.099,
+   "maxY": 609.361
+  },
+  {
+   "id": "Zlance",
+   "key": "LANCE",
+   "name": "Lancet",
+   "minX": -31.3146,
+   "minY": 148.235,
+   "maxX": 267.099,
+   "maxY": 369.954
+  },
+  {
+   "id": "Zsuff1",
+   "key": "SUFFO",
+   "name": "Suffolk",
+   "minX": -483.208,
+   "minY": -222.048,
+   "maxX": -31.3146,
+   "maxY": -139.945
+  },
+  {
+   "id": "Zital",
+   "key": "LITAL",
+   "name": "Little Italy",
+   "minX": -254.508,
+   "minY": -321.624,
+   "maxX": -76.2142,
+   "maxY": -222.048
+  },
+  {
+   "id": "Zcgci4",
+   "key": "CASGC",
+   "name": "Castle Garden City",
+   "minX": -691.208,
+   "minY": -346.624,
+   "maxX": -483.208,
+   "maxY": -139.945
+  },
+  {
+   "id": "Zsuff2",
+   "key": "SUFFO",
+   "name": "Suffolk",
+   "minX": -483.208,
+   "minY": -346.624,
+   "maxX": -254.508,
+   "maxY": -222.048
+  },
+  {
+   "id": "ZCity1",
+   "key": "CITH",
+   "name": "City Hall",
+   "minX": -254.508,
+   "minY": -346.624,
+   "maxX": -76.2143,
+   "maxY": -321.624
+  },
+  {
+   "id": "ZCity2",
+   "key": "CITH",
+   "name": "City Hall",
+   "minX": -304.118,
+   "minY": -602.863,
+   "maxX": -76.2143,
+   "maxY": -346.624
+  },
+  {
+   "id": "Zchin",
+   "key": "CHITO",
+   "name": "Chinatown",
+   "minX": -76.2143,
+   "minY": -505.423,
+   "maxX": 212.278,
+   "maxY": -298.546
+  },
+  {
+   "id": "Zlowe1",
+   "key": "LOWEA",
+   "name": "Lower Easton",
+   "minX": -76.2142,
+   "minY": -298.546,
+   "maxX": 212.278,
+   "maxY": -222.048
+  },
+  {
+   "id": "Zlowe2",
+   "key": "LOWEA",
+   "name": "Lower Easton",
+   "minX": -31.3146,
+   "minY": -222.048,
+   "maxX": 212.278,
+   "maxY": -139.945
+  },
+  {
+   "id": "Zfisn",
+   "key": "FISSN",
+   "name": "Fishmarket North",
+   "minX": 212.278,
+   "minY": -303.904,
+   "maxX": 394.167,
+   "maxY": -139.945
+  },
+  {
+   "id": "Zfiss1",
+   "key": "FISSO",
+   "name": "Fishmarket South",
+   "minX": 212.278,
+   "minY": -505.423,
+   "maxX": 401.667,
+   "maxY": -303.904
+  },
+  {
+   "id": "Zfiss2",
+   "key": "FISSO",
+   "name": "Fishmarket South",
+   "minX": 401.667,
+   "minY": -505.423,
+   "maxX": 490.904,
+   "maxY": -445.003
+  },
+  {
+   "id": "Zexc1",
+   "key": "THXCH",
+   "name": "The Exchange",
+   "minX": -304.118,
+   "minY": -773.537,
+   "maxX": -76.2143,
+   "maxY": -602.863
+  },
+  {
+   "id": "Zexc2",
+   "key": "THXCH",
+   "name": "The Exchange",
+   "minX": -76.2143,
+   "minY": -580.551,
+   "maxX": 218.68,
+   "maxY": -505.423
+  },
+  {
+   "id": "Zexc3",
+   "key": "THXCH",
+   "name": "The Exchange",
+   "minX": -76.2143,
+   "minY": -690.606,
+   "maxX": 268.584,
+   "maxY": -580.551
+  },
+  {
+   "id": "Zexc4",
+   "key": "THXCH",
+   "name": "The Exchange",
+   "minX": -76.2143,
+   "minY": -773.537,
+   "maxX": 123.786,
+   "maxY": -690.606
+  },
+  {
+   "id": "Zcgar3",
+   "key": "CASGR",
+   "name": "Castle Gardens",
+   "minX": 123.786,
+   "minY": -773.537,
+   "maxX": 304.217,
+   "maxY": -690.606
+  },
+  {
+   "id": "Zfiss3",
+   "key": "FISSO",
+   "name": "Fishmarket South",
+   "minX": 218.68,
+   "minY": -580.551,
+   "maxX": 490.904,
+   "maxY": -505.423
+  },
+  {
+   "id": "Zfiss4",
+   "key": "FISSO",
+   "name": "Fishmarket South",
+   "minX": 268.584,
+   "minY": -690.606,
+   "maxX": 490.904,
+   "maxY": -580.551
+  },
+  {
+   "id": "Zfiss5",
+   "key": "FISSO",
+   "name": "Fishmarket South",
+   "minX": 304.217,
+   "minY": -790.77,
+   "maxX": 434.896,
+   "maxY": -690.606
+  },
+  {
+   "id": "Zcois1",
+   "key": "COISL",
+   "name": "Colony Island",
+   "minX": 490.904,
+   "minY": -407.903,
+   "maxX": 567.091,
+   "maxY": -368.603
+  },
+  {
+   "id": "Zcois4",
+   "key": "COISL",
+   "name": "Colony Island",
+   "minX": 348.619,
+   "minY": 34.5953,
+   "maxX": 548.856,
+   "maxY": 148.235
+  },
+  {
+   "id": "Zcois5",
+   "key": "COISL",
+   "name": "Colony Island",
+   "minX": 345.646,
+   "minY": 148.235,
+   "maxX": 579.713,
+   "maxY": 480.058
+  },
+  {
+   "id": "Zlanc1",
+   "key": "LANCA",
+   "name": "Lancaster",
+   "minX": -31.3146,
+   "minY": 906.696,
+   "maxX": 214.634,
+   "maxY": 1075.61
+  },
+  {
+   "id": "Zmide",
+   "key": "MIDPE",
+   "name": "Middle Park East",
+   "minX": -31.3146,
+   "minY": 609.361,
+   "maxX": 211.533,
+   "maxY": 906.696
+  },
+  {
+   "id": "Zleft1",
+   "key": "LEFWO",
+   "name": "Leftwood",
+   "minX": -1454.47,
+   "minY": 1147.54,
+   "maxX": -738.262,
+   "maxY": 1417.7
+  },
+  {
+   "id": "ZSTEI2",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 1022.31,
+   "minY": 1014.76,
+   "maxX": 1361.46,
+   "maxY": 1185.08
+  },
+  {
+   "id": "ZSTEI11",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 1361.46,
+   "minY": 1014.76,
+   "maxX": 1452.01,
+   "maxY": 1115.06
+  },
+  {
+   "id": "Zcois3",
+   "key": "COISL",
+   "name": "Colony Island",
+   "minX": 364.765,
+   "minY": -36.926,
+   "maxX": 566.461,
+   "maxY": 34.5953
+  },
+  {
+   "id": "Zcois8",
+   "key": "COISL",
+   "name": "Colony Island",
+   "minX": 406.158,
+   "minY": -133.745,
+   "maxX": 570.314,
+   "maxY": -36.926
+  },
+  {
+   "id": "ZEHOK9",
+   "key": "ESHOO",
+   "name": "East Hook",
+   "minX": 595.54,
+   "minY": -5.14662,
+   "maxX": 720.266,
+   "maxY": 101.967
+  },
+  {
+   "id": "ZBOAB3",
+   "key": "BOAB",
+   "name": "BOABO",
+   "minX": 660.374,
+   "minY": 101.967,
+   "maxX": 720.266,
+   "maxY": 226.353
+  },
+  {
+   "id": "ZLBAY2",
+   "key": "LTBAY",
+   "name": "Little Bay",
+   "minX": 1443.64,
+   "minY": 1511.74,
+   "maxX": 1644.07,
+   "maxY": 1887.14
+  },
+  {
+   "id": "ZLBAY1",
+   "key": "LTBAY",
+   "name": "Little Bay",
+   "minX": 1443.64,
+   "minY": 1887.14,
+   "maxX": 1549.29,
+   "maxY": 1980.9
+  },
+  {
+   "id": "ZINDUS5",
+   "key": "INSTI",
+   "name": "Industrial",
+   "minX": 1443.64,
+   "minY": 1338.76,
+   "maxX": 1483.64,
+   "maxY": 1511.74
+  },
+  {
+   "id": "ZLBAY3",
+   "key": "LTBAY",
+   "name": "Little Bay",
+   "minX": 1483.64,
+   "minY": 1467.22,
+   "maxX": 1601.91,
+   "maxY": 1511.74
+  },
+  {
+   "id": "ZHap1",
+   "key": "HAPIN",
+   "name": "Happiness Island",
+   "minX": -833.596,
+   "minY": -779.497,
+   "maxX": -490.549,
+   "maxY": -648.254
+  },
+  {
+   "id": "ZHap2",
+   "key": "HAPIN",
+   "name": "Happiness Island",
+   "minX": -813.427,
+   "minY": -910.74,
+   "maxX": -436.682,
+   "maxY": -779.497
+  },
+  {
+   "id": "ZHap3",
+   "key": "HAPIN",
+   "name": "Happiness Island",
+   "minX": -783.242,
+   "minY": -1086.35,
+   "maxX": -377.497,
+   "maxY": -910.606
+  },
+  {
+   "id": "Zlanc2",
+   "key": "LANCA",
+   "name": "Lancaster",
+   "minX": -31.3146,
+   "minY": 1075.61,
+   "maxX": 233.733,
+   "maxY": 1191.31
+  },
+  {
+   "id": "Zehol2",
+   "key": "EAHOL",
+   "name": "East Holland",
+   "minX": 153.233,
+   "minY": 1191.31,
+   "maxX": 224.42,
+   "maxY": 1298.1
+  },
+  {
+   "id": "Znort2",
+   "key": "NORWO",
+   "name": "Northwood",
+   "minX": -510.167,
+   "minY": 1610.15,
+   "maxX": -165.606,
+   "maxY": 1870.54
+  },
+  {
+   "id": "Znort3",
+   "key": "NORWO",
+   "name": "Northwood",
+   "minX": -165.606,
+   "minY": 1610.15,
+   "maxX": 9.72626,
+   "maxY": 1754.75
+  },
+  {
+   "id": "Znhol2",
+   "key": "NOHOL",
+   "name": "North Holland",
+   "minX": -634.125,
+   "minY": 1305.98,
+   "maxX": -273.709,
+   "maxY": 1407.38
+  },
+  {
+   "id": "Zmdw2",
+   "key": "MIDPW",
+   "name": "Middle Park West",
+   "minX": -679.219,
+   "minY": 745.696,
+   "maxX": -381.711,
+   "maxY": 837.076
+  },
+  {
+   "id": "Zmdw3",
+   "key": "MIDPW",
+   "name": "Middle Park West",
+   "minX": -702.852,
+   "minY": 837.076,
+   "maxX": -381.711,
+   "maxY": 906.696
+  },
+  {
+   "id": "Zpurg2",
+   "key": "PUGAT",
+   "name": "Purgatory",
+   "minX": -778.416,
+   "minY": 438.883,
+   "maxX": -381.711,
+   "maxY": 509.597
+  },
+  {
+   "id": "Zpurg3",
+   "key": "PUGAT",
+   "name": "Purgatory",
+   "minX": -751.416,
+   "minY": 361.597,
+   "maxX": -381.724,
+   "maxY": 438.883
+  },
+  {
+   "id": "Zald2",
+   "key": "ALDCI",
+   "name": "Alderney City",
+   "minX": -1481.63,
+   "minY": 882.454,
+   "maxX": -745.72,
+   "maxY": 1147.54
+  },
+  {
+   "id": "Zald4",
+   "key": "ALDCI",
+   "name": "Alderney City",
+   "minX": -1380.25,
+   "minY": 641.471,
+   "maxX": -745.72,
+   "maxY": 882.454
+  },
+  {
+   "id": "Zact1",
+   "key": "ACTRR",
+   "name": "Acter",
+   "minX": -2023.89,
+   "minY": 374.04,
+   "maxX": -1313.85,
+   "maxY": 641.471
+  },
+  {
+   "id": "Zact2",
+   "key": "ACTRR",
+   "name": "Acter",
+   "minX": -2023.89,
+   "minY": 203.392,
+   "maxX": -1383.78,
+   "maxY": 374.04
+  },
+  {
+   "id": "Zport",
+   "key": "PORTU",
+   "name": "Port Tudor",
+   "minX": -1383.78,
+   "minY": 203.392,
+   "maxX": -897.531,
+   "maxY": 374.04
+  },
+  {
+   "id": "Ztudo2",
+   "key": "TUDOR",
+   "name": "Tudor",
+   "minX": -2281.2,
+   "minY": -234.742,
+   "maxX": -2023.89,
+   "maxY": 289.462
+  },
+  {
+   "id": "Zacti",
+   "key": "ACTIP",
+   "name": "Acter Industrial Park",
+   "minX": -2281.2,
+   "minY": -839.742,
+   "maxX": -933.339,
+   "maxY": -234.742
+  },
+  {
+   "id": "Ztri",
+   "key": "THTRI",
+   "name": "The Triangle",
+   "minX": -381.724,
+   "minY": -139.945,
+   "maxX": -31.3146,
+   "maxY": 148.235
+  },
+  {
+   "id": "ZRHIL3",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 826.52,
+   "minY": -20.0898,
+   "maxX": 899.995,
+   "maxY": 33.9341
+  },
+  {
+   "id": "ZRHIL7",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 861.788,
+   "minY": -76.398,
+   "maxX": 899.995,
+   "maxY": -68.986
+  },
+  {
+   "id": "ZRHIL8",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 882.172,
+   "minY": -82.4202,
+   "maxX": 899.995,
+   "maxY": -76.398
+  },
+  {
+   "id": "ZRHIL9",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 890.511,
+   "minY": -89.8322,
+   "maxX": 899.995,
+   "maxY": -82.4202
+  },
+  {
+   "id": "ZRHIL5",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 837.984,
+   "minY": -49.6839,
+   "maxX": 899.995,
+   "maxY": -41.0366
+  },
+  {
+   "id": "ZEHOK8",
+   "key": "ESHOO",
+   "name": "East Hook",
+   "minX": 720.266,
+   "minY": -20.0898,
+   "maxX": 826.52,
+   "maxY": 33.9341
+  },
+  {
+   "id": "ZEHOK6",
+   "key": "ESHOO",
+   "name": "East Hook",
+   "minX": 720.266,
+   "minY": -49.6839,
+   "maxX": 837.984,
+   "maxY": -41.0366
+  },
+  {
+   "id": "ZEHOK4",
+   "key": "ESHOO",
+   "name": "East Hook",
+   "minX": 720.266,
+   "minY": -76.398,
+   "maxX": 861.788,
+   "maxY": -68.986
+  },
+  {
+   "id": "ZEHOK3",
+   "key": "ESHOO",
+   "name": "East Hook",
+   "minX": 720.266,
+   "minY": -82.4202,
+   "maxX": 882.172,
+   "maxY": -76.398
+  },
+  {
+   "id": "ZEHOK2",
+   "key": "ESHOO",
+   "name": "East Hook",
+   "minX": 720.266,
+   "minY": -89.8322,
+   "maxX": 890.511,
+   "maxY": -82.4202
+  },
+  {
+   "id": "ZEHOK7",
+   "key": "ESHOO",
+   "name": "East Hook",
+   "minX": 720.266,
+   "minY": -41.0366,
+   "maxX": 833.377,
+   "maxY": -20.0898
+  },
+  {
+   "id": "ZEHOK5",
+   "key": "ESHOO",
+   "name": "East Hook",
+   "minX": 720.266,
+   "minY": -68.986,
+   "maxX": 848.133,
+   "maxY": -49.6839
+  },
+  {
+   "id": "ZRHIL4",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 833.377,
+   "minY": -41.0366,
+   "maxX": 899.995,
+   "maxY": -20.0898
+  },
+  {
+   "id": "ZRHIL6",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 848.133,
+   "minY": -68.986,
+   "maxX": 899.995,
+   "maxY": -49.6839
+  },
+  {
+   "id": "Zald1",
+   "key": "ALDCI",
+   "name": "Alderney City",
+   "minX": -1659.55,
+   "minY": 882.454,
+   "maxX": -1481.63,
+   "maxY": 1029.8
+  },
+  {
+   "id": "Zwest2",
+   "key": "WESDY",
+   "name": "Westdyke",
+   "minX": -1081.63,
+   "minY": 1954.73,
+   "maxX": -849.897,
+   "maxY": 2019.95
+  },
+  {
+   "id": "ZDOWNT",
+   "key": "DOWTW",
+   "name": "Downtown",
+   "minX": 954.063,
+   "minY": -12.7522,
+   "maxX": 1119.97,
+   "maxY": 321.351
+  },
+  {
+   "id": "ZFIEPR2",
+   "key": "FIREP",
+   "name": "Firefly Projects",
+   "minX": 1180.09,
+   "minY": -472.138,
+   "maxX": 1281.98,
+   "maxY": -364.609
+  },
+  {
+   "id": "ZFIEPR4",
+   "key": "FIREP",
+   "name": "Firefly Projects",
+   "minX": 1180.09,
+   "minY": -364.609,
+   "maxX": 1445.28,
+   "maxY": -280.181
+  },
+  {
+   "id": "ZOUTLO",
+   "key": "OUTL",
+   "name": "Outlook",
+   "minX": 954.063,
+   "minY": -280.181,
+   "maxX": 1139.43,
+   "maxY": -12.7522
+  },
+  {
+   "id": "ZHOVEB3",
+   "key": "HOBEH",
+   "name": "Hove Beach",
+   "minX": 954.063,
+   "minY": -472.138,
+   "maxX": 1180.09,
+   "maxY": -280.181
+  },
+  {
+   "id": "ZHOVEB2",
+   "key": "HOBEH",
+   "name": "Hove Beach",
+   "minX": 720.266,
+   "minY": -472.138,
+   "maxX": 954.063,
+   "maxY": -232.36
+  },
+  {
+   "id": "ZRHIL2",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 826.52,
+   "minY": 33.9341,
+   "maxX": 954.063,
+   "maxY": 321.351
+  },
+  {
+   "id": "ZRHIL1",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 899.995,
+   "minY": -89.8322,
+   "maxX": 954.063,
+   "maxY": 33.9341
+  },
+  {
+   "id": "ZBOAB2",
+   "key": "BOAB",
+   "name": "BOABO",
+   "minX": 720.266,
+   "minY": 33.9341,
+   "maxX": 826.52,
+   "maxY": 321.351
+  },
+  {
+   "id": "ZHOVEB1",
+   "key": "HOBEH",
+   "name": "Hove Beach",
+   "minX": 720.266,
+   "minY": -580.431,
+   "maxX": 1179.92,
+   "maxY": -472.138
+  },
+  {
+   "id": "ZFIEPR1",
+   "key": "FIREP",
+   "name": "Firefly Projects",
+   "minX": 1179.92,
+   "minY": -580.431,
+   "maxX": 1281.98,
+   "maxY": -472.138
+  },
+  {
+   "id": "ZEHOK1",
+   "key": "ESHOO",
+   "name": "East Hook",
+   "minX": 720.266,
+   "minY": -232.36,
+   "maxX": 954.063,
+   "maxY": -89.8322
+  },
+  {
+   "id": "ZBOAB1",
+   "key": "BOAB",
+   "name": "BOABO",
+   "minX": 720.266,
+   "minY": 321.351,
+   "maxX": 1050.76,
+   "maxY": 539.984
+  },
+  {
+   "id": "ZSTEI1",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 795.605,
+   "minY": 656.075,
+   "maxX": 1206.41,
+   "maxY": 776.226
+  },
+  {
+   "id": "ZSTEI4",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 1259.51,
+   "minY": 907.671,
+   "maxX": 1355.35,
+   "maxY": 1014.76
+  },
+  {
+   "id": "ZSTEI5",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 1259.51,
+   "minY": 879.011,
+   "maxX": 1332.09,
+   "maxY": 907.671
+  },
+  {
+   "id": "ZSTEI6",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 1259.51,
+   "minY": 855.339,
+   "maxX": 1319.76,
+   "maxY": 879.011
+  },
+  {
+   "id": "ZSTEI7",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 1259.51,
+   "minY": 837.092,
+   "maxX": 1308.91,
+   "maxY": 855.339
+  },
+  {
+   "id": "ZSTEI8",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 1259.51,
+   "minY": 808.982,
+   "maxX": 1297.08,
+   "maxY": 837.092
+  },
+  {
+   "id": "ZSTEI9",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 1259.51,
+   "minY": 791.094,
+   "maxX": 1288.54,
+   "maxY": 808.982
+  },
+  {
+   "id": "ZESTCT2",
+   "key": "EISLC",
+   "name": "East Island City",
+   "minX": 795.605,
+   "minY": 539.984,
+   "maxX": 1259.51,
+   "maxY": 656.075
+  },
+  {
+   "id": "ZMPARK4",
+   "key": "MEADP",
+   "name": "Meadows Park",
+   "minX": 1355.35,
+   "minY": 795.065,
+   "maxX": 1713.81,
+   "maxY": 1014.76
+  },
+  {
+   "id": "ZMPARK1",
+   "key": "MEADP",
+   "name": "Meadows Park",
+   "minX": 1355.35,
+   "minY": 466.202,
+   "maxX": 1558.8,
+   "maxY": 795.065
+  },
+  {
+   "id": "ZESTCT9",
+   "key": "EISLC",
+   "name": "East Island City",
+   "minX": 1288.54,
+   "minY": 791.094,
+   "maxX": 1355.35,
+   "maxY": 808.982
+  },
+  {
+   "id": "ZESTCT5",
+   "key": "EISLC",
+   "name": "East Island City",
+   "minX": 1297.08,
+   "minY": 808.982,
+   "maxX": 1355.35,
+   "maxY": 837.092
+  },
+  {
+   "id": "ZESTCT6",
+   "key": "EISLC",
+   "name": "East Island City",
+   "minX": 1308.91,
+   "minY": 837.092,
+   "maxX": 1355.35,
+   "maxY": 855.339
+  },
+  {
+   "id": "ZESTCT7",
+   "key": "EISLC",
+   "name": "East Island City",
+   "minX": 1319.76,
+   "minY": 855.339,
+   "maxX": 1355.35,
+   "maxY": 879.011
+  },
+  {
+   "id": "ZESTCT8",
+   "key": "EISLC",
+   "name": "East Island City",
+   "minX": 1332.09,
+   "minY": 879.011,
+   "maxX": 1355.35,
+   "maxY": 907.671
+  },
+  {
+   "id": "ZCERV1",
+   "key": "CERHE",
+   "name": "Cerveza Heights",
+   "minX": 1050.76,
+   "minY": 321.351,
+   "maxX": 1355.35,
+   "maxY": 539.984
+  },
+  {
+   "id": "ZCERV2",
+   "key": "CERHE",
+   "name": "Cerveza Heights",
+   "minX": 1355.35,
+   "minY": 321.351,
+   "maxX": 1519.08,
+   "maxY": 466.202
+  },
+  {
+   "id": "ZEHOK10",
+   "key": "ESHOO",
+   "name": "East Hook",
+   "minX": 650.385,
+   "minY": -441.118,
+   "maxX": 720.266,
+   "maxY": -5.14664
+  },
+  {
+   "id": "ZCERV4",
+   "key": "CERHE",
+   "name": "Cerveza Heights",
+   "minX": 1519.08,
+   "minY": 345.809,
+   "maxX": 1558.8,
+   "maxY": 466.202
+  },
+  {
+   "id": "ZSHTLER",
+   "key": "SCHOL",
+   "name": "Schottler",
+   "minX": 1119.97,
+   "minY": -12.7522,
+   "maxX": 1409.97,
+   "maxY": 321.351
+  },
+  {
+   "id": "ZCERV3",
+   "key": "CERHE",
+   "name": "Cerveza Heights",
+   "minX": 1409.97,
+   "minY": 273.548,
+   "maxX": 1519.08,
+   "maxY": 321.351
+  },
+  {
+   "id": "ZBECCT1",
+   "key": "BEECW",
+   "name": "Beechwood City",
+   "minX": 1409.97,
+   "minY": -12.7521,
+   "maxX": 1519.08,
+   "maxY": 273.548
+  },
+  {
+   "id": "ZBECCT2",
+   "key": "BEECW",
+   "name": "Beechwood City",
+   "minX": 1519.08,
+   "minY": -130.564,
+   "maxX": 1627.59,
+   "maxY": 287.148
+  },
+  {
+   "id": "ZBECCT3",
+   "key": "BEECW",
+   "name": "Beechwood City",
+   "minX": 1627.59,
+   "minY": -82.8522,
+   "maxX": 1753.83,
+   "maxY": 287.148
+  },
+  {
+   "id": "ZMPARK2",
+   "key": "MEADP",
+   "name": "Meadows Park",
+   "minX": 1713.81,
+   "minY": 795.065,
+   "maxX": 1931.48,
+   "maxY": 1170.58
+  },
+  {
+   "id": "ZAIRPT1",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 1931.48,
+   "minY": 795.065,
+   "maxX": 2441.58,
+   "maxY": 1076.28
+  },
+  {
+   "id": "ZSLOPES",
+   "key": "SUTHS",
+   "name": "South Slopes",
+   "minX": 1139.43,
+   "minY": -280.181,
+   "maxX": 1519.08,
+   "maxY": -12.7521
+  },
+  {
+   "id": "ZAIRPT2",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 1753.83,
+   "minY": -209.055,
+   "maxX": 2737.31,
+   "maxY": 137.321
+  },
+  {
+   "id": "ZMPARK3",
+   "key": "MEADP",
+   "name": "Meadows Park",
+   "minX": 1452.01,
+   "minY": 1014.76,
+   "maxX": 1713.81,
+   "maxY": 1210.98
+  },
+  {
+   "id": "ZSOHAN2",
+   "key": "STHBO",
+   "name": "South Bohan",
+   "minX": 350.911,
+   "minY": 1188.17,
+   "maxX": 701.523,
+   "maxY": 1341.68
+  },
+  {
+   "id": "ZINDUS3",
+   "key": "INSTI",
+   "name": "Industrial",
+   "minX": 863.135,
+   "minY": 1338.76,
+   "maxX": 1443.64,
+   "maxY": 1661.55
+  },
+  {
+   "id": "ZNRDNS2",
+   "key": "NRTGA",
+   "name": "Northern Gardens",
+   "minX": 942.316,
+   "minY": 1848.46,
+   "maxX": 1264.12,
+   "maxY": 2193.11
+  },
+  {
+   "id": "ZNRDNS5",
+   "key": "NRTGA",
+   "name": "Northern Gardens",
+   "minX": 1025.44,
+   "minY": 1762.25,
+   "maxX": 1264.12,
+   "maxY": 1848.46
+  },
+  {
+   "id": "ZNRDNS6",
+   "key": "NRTGA",
+   "name": "Northern Gardens",
+   "minX": 1060.82,
+   "minY": 1719.24,
+   "maxX": 1264.12,
+   "maxY": 1762.25
+  },
+  {
+   "id": "ZNRDNS7",
+   "key": "NRTGA",
+   "name": "Northern Gardens",
+   "minX": 1099.92,
+   "minY": 1661.55,
+   "maxX": 1264.12,
+   "maxY": 1719.24
+  },
+  {
+   "id": "ZLBAY4",
+   "key": "LTBAY",
+   "name": "Little Bay",
+   "minX": 1386.12,
+   "minY": 1661.55,
+   "maxX": 1443.64,
+   "maxY": 1980.9
+  },
+  {
+   "id": "ZNRDNS3",
+   "key": "NRTGA",
+   "name": "Northern Gardens",
+   "minX": 1264.12,
+   "minY": 1848.46,
+   "maxX": 1386.12,
+   "maxY": 2193.11
+  },
+  {
+   "id": "ZNRDNS4",
+   "key": "NRTGA",
+   "name": "Northern Gardens",
+   "minX": 1386.12,
+   "minY": 1980.9,
+   "maxX": 1443.64,
+   "maxY": 2154.31
+  },
+  {
+   "id": "ZCHASE2",
+   "key": "CHAPO",
+   "name": "Chase Point",
+   "minX": 701.523,
+   "minY": 1188.17,
+   "maxX": 863.135,
+   "maxY": 1516.68
+  },
+  {
+   "id": "ZCHASE1",
+   "key": "CHAPO",
+   "name": "Chase Point",
+   "minX": 863.135,
+   "minY": 1198.39,
+   "maxX": 913.38,
+   "maxY": 1338.76
+  },
+  {
+   "id": "ZINDUS4",
+   "key": "INSTI",
+   "name": "Industrial",
+   "minX": 676.386,
+   "minY": 1516.68,
+   "maxX": 863.135,
+   "maxY": 1743.38
+  },
+  {
+   "id": "ZBOULE3",
+   "key": "BOULE",
+   "name": "Boulevard",
+   "minX": 515.618,
+   "minY": 1743.38,
+   "maxX": 781.36,
+   "maxY": 1818.99
+  },
+  {
+   "id": "ZINDUS6",
+   "key": "INSTI",
+   "name": "Industrial",
+   "minX": 863.135,
+   "minY": 1661.55,
+   "maxX": 1060.82,
+   "maxY": 1762.25
+  },
+  {
+   "id": "ZINDUS2",
+   "key": "INSTI",
+   "name": "Industrial",
+   "minX": 1060.82,
+   "minY": 1661.55,
+   "maxX": 1099.92,
+   "maxY": 1719.24
+  },
+  {
+   "id": "ZINDUS1",
+   "key": "INSTI",
+   "name": "Industrial",
+   "minX": 942.316,
+   "minY": 1762.25,
+   "maxX": 1025.44,
+   "maxY": 1848.46
+  },
+  {
+   "id": "ZBOULE4",
+   "key": "BOULE",
+   "name": "Boulevard",
+   "minX": 781.36,
+   "minY": 1743.38,
+   "maxX": 863.135,
+   "maxY": 2206.99
+  },
+  {
+   "id": "ZNRDNS1",
+   "key": "NRTGA",
+   "name": "Northern Gardens",
+   "minX": 863.135,
+   "minY": 1762.25,
+   "maxX": 942.316,
+   "maxY": 2206.99
+  },
+  {
+   "id": "ZESTCT1",
+   "key": "EISLC",
+   "name": "East Island City",
+   "minX": 1206.41,
+   "minY": 656.075,
+   "maxX": 1259.51,
+   "maxY": 776.226
+  },
+  {
+   "id": "ZESTCT3",
+   "key": "EISLC",
+   "name": "East Island City",
+   "minX": 1259.51,
+   "minY": 539.984,
+   "maxX": 1355.35,
+   "maxY": 776.226
+  },
+  {
+   "id": "ZSTEI10",
+   "key": "STEIN",
+   "name": "Steinway",
+   "minX": 1259.51,
+   "minY": 776.226,
+   "maxX": 1278.94,
+   "maxY": 791.094
+  },
+  {
+   "id": "ZESTCT4",
+   "key": "EISLC",
+   "name": "East Island City",
+   "minX": 1278.94,
+   "minY": 776.226,
+   "maxX": 1355.35,
+   "maxY": 791.094
+  },
+  {
+   "id": "ZLBAY5",
+   "key": "LTBAY",
+   "name": "Little Bay",
+   "minX": 1264.12,
+   "minY": 1661.55,
+   "maxX": 1386.12,
+   "maxY": 1848.46
+  },
+  {
+   "id": "Zport1",
+   "key": "PORTU",
+   "name": "Port Tudor",
+   "minX": -1294.57,
+   "minY": -234.742,
+   "maxX": -933.339,
+   "maxY": 203.392
+  },
+  {
+   "id": "Ztudo1",
+   "key": "TUDOR",
+   "name": "Tudor",
+   "minX": -2023.89,
+   "minY": -234.742,
+   "maxX": -1294.57,
+   "maxY": 203.392
+  },
+  {
+   "id": "ZRHIL10",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 869.072,
+   "minY": 321.351,
+   "maxX": 954.063,
+   "maxY": 364.191
+  },
+  {
+   "id": "ZBOAB4",
+   "key": "BOAB",
+   "name": "BOABO",
+   "minX": 826.506,
+   "minY": 101.246,
+   "maxX": 851.424,
+   "maxY": 172.239
+  },
+  {
+   "id": "ZBOAB5",
+   "key": "BOAB",
+   "name": "BOABO",
+   "minX": 851.424,
+   "minY": 143.866,
+   "maxX": 868.301,
+   "maxY": 172.239
+  },
+  {
+   "id": "ZBOAB6",
+   "key": "BOAB",
+   "name": "BOABO",
+   "minX": 826.52,
+   "minY": 172.239,
+   "maxX": 875.301,
+   "maxY": 321.351
+  },
+  {
+   "id": "ZRHIL11",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 910.813,
+   "minY": 364.191,
+   "maxX": 954.063,
+   "maxY": 418.25
+  },
+  {
+   "id": "ZRHIL12",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 865.39,
+   "minY": 364.191,
+   "maxX": 910.813,
+   "maxY": 377.487
+  },
+  {
+   "id": "ZRHIL13",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 869.537,
+   "minY": 377.487,
+   "maxX": 910.813,
+   "maxY": 386.178
+  },
+  {
+   "id": "ZRHIL15",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 877.244,
+   "minY": 386.178,
+   "maxX": 910.813,
+   "maxY": 397.612
+  },
+  {
+   "id": "ZRHIL16",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 886.591,
+   "minY": 397.612,
+   "maxX": 910.813,
+   "maxY": 406.339
+  },
+  {
+   "id": "ZRHIL14",
+   "key": "ROTTH",
+   "name": "Rotterdam Hill",
+   "minX": 898.111,
+   "minY": 406.339,
+   "maxX": 910.813,
+   "maxY": 412.662
+  },
+  {
+   "id": "ZMHILLS",
+   "key": "MEADH",
+   "name": "Meadow Hills",
+   "minX": 1558.8,
+   "minY": 345.809,
+   "maxX": 1659.9,
+   "maxY": 795.065
+  },
+  {
+   "id": "ZFIEPR3",
+   "key": "FIREP",
+   "name": "Firefly Projects",
+   "minX": 1281.98,
+   "minY": -580.431,
+   "maxX": 1445.28,
+   "maxY": -364.609
+  },
+  {
+   "id": "ZFRIS2",
+   "key": "FIISL",
+   "name": "Firefly Island",
+   "minX": 630.349,
+   "minY": -713.653,
+   "maxX": 1445.28,
+   "maxY": -580.431
+  },
+  {
+   "id": "Zberc",
+   "key": "BERCH",
+   "name": "Berchem",
+   "minX": -2023.89,
+   "minY": 641.471,
+   "maxX": -1380.25,
+   "maxY": 882.454
+  },
+  {
+   "id": "Zberc1",
+   "key": "BERCH",
+   "name": "Berchem",
+   "minX": -2023.89,
+   "minY": 434.333,
+   "maxX": -1427.83,
+   "maxY": 641.471
+  },
+  {
+   "id": "ZAIRPT3",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 1873.7,
+   "minY": 137.321,
+   "maxX": 2879.3,
+   "maxY": 795.065
+  },
+  {
+   "id": "ZWILIS1",
+   "key": "WILLI",
+   "name": "Willis",
+   "minX": 1659.9,
+   "minY": 345.809,
+   "maxX": 1873.7,
+   "maxY": 795.065
+  },
+  {
+   "id": "ZBECCT5",
+   "key": "BEECW",
+   "name": "Beechwood City",
+   "minX": 1519.08,
+   "minY": 287.148,
+   "maxX": 1873.7,
+   "maxY": 345.809
+  },
+  {
+   "id": "ZBECCT4",
+   "key": "BEECW",
+   "name": "Beechwood City",
+   "minX": 1753.83,
+   "minY": 137.321,
+   "maxX": 1873.7,
+   "maxY": 287.148
+  },
+  {
+   "id": "ZAIRU0",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 2369.27,
+   "minY": 137.321,
+   "maxX": 2647.66,
+   "maxY": 795.065
+  },
+  {
+   "id": "ZAIRU2",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 2101.53,
+   "minY": 19.8913,
+   "maxX": 2435.53,
+   "maxY": 137.321
+  },
+  {
+   "id": "ZAIRU4",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 2117.52,
+   "minY": 137.321,
+   "maxX": 2138.11,
+   "maxY": 167.691
+  },
+  {
+   "id": "ZAIRU5",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 2232.38,
+   "minY": 182.049,
+   "maxX": 2243.97,
+   "maxY": 193.607
+  },
+  {
+   "id": "ZAIRU3",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 2138.11,
+   "minY": 137.321,
+   "maxX": 2369.27,
+   "maxY": 182.049
+  },
+  {
+   "id": "ZAIRU6",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 2328.07,
+   "minY": 253.06,
+   "maxX": 2369.27,
+   "maxY": 277.326
+  },
+  {
+   "id": "ZAIRU7",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 2328.07,
+   "minY": 500.043,
+   "maxX": 2369.27,
+   "maxY": 524.31
+  },
+  {
+   "id": "ZAIRU8",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 2179.55,
+   "minY": 624.746,
+   "maxX": 2369.27,
+   "maxY": 795.065
+  },
+  {
+   "id": "ZAIRU9",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 2328.07,
+   "minY": 577.51,
+   "maxX": 2369.27,
+   "maxY": 624.746
+  },
+  {
+   "id": "ZAIRU1",
+   "key": "FRANI",
+   "name": "Francis International Airport",
+   "minX": 2179.55,
+   "minY": 536.785,
+   "maxX": 2187.58,
+   "maxY": 624.746
+  },
+  {
+   "id": "ZFIEPR5",
+   "key": "FIREP",
+   "name": "Firefly Projects",
+   "minX": 1180.09,
+   "minY": -280.181,
+   "maxX": 1393.38,
+   "maxY": -225.707
+  },
+  {
+   "id": "ZBEG1",
+   "key": "BEGGA",
+   "name": "Beachgate",
+   "minX": 1224.18,
+   "minY": -713.653,
+   "maxX": 1445.28,
+   "maxY": -580.431
+  },
+  {
+   "id": "ZBEG2",
+   "key": "BEGGA",
+   "name": "Beachgate",
+   "minX": 1224.18,
+   "minY": -924.02,
+   "maxX": 1496.33,
+   "maxY": -713.653
+  },
+  {
+   "id": "ZFRIS1",
+   "key": "FIISL",
+   "name": "Firefly Island",
+   "minX": 630.349,
+   "minY": -881.62,
+   "maxX": 1224.18,
+   "maxY": -713.653
+  },
+  {
+   "id": "ZBRI1",
+   "key": "BRBRO",
+   "name": "Broker Bridge",
+   "minX": 401.667,
+   "minY": -443.017,
+   "maxX": 906.08,
+   "maxY": -368.603
+  },
+  {
+   "id": "ZBRI2",
+   "key": "BRALG",
+   "name": "Algonquin Bridge",
+   "minX": -31.3146,
+   "minY": 217.798,
+   "maxX": 809.208,
+   "maxY": 307.377
+  },
+  {
+   "id": "ZBRI3",
+   "key": "BREBB",
+   "name": "East Borough Bridge",
+   "minX": 616.353,
+   "minY": 599.436,
+   "maxX": 706.969,
+   "maxY": 649.391
+  },
+  {
+   "id": "ZBRI3",
+   "key": "BREBB",
+   "name": "East Borough Bridge",
+   "minX": 706.969,
+   "minY": 599.436,
+   "maxX": 795.605,
+   "maxY": 649.391
+  },
+  {
+   "id": "ZBRI4",
+   "key": "BREBB",
+   "name": "East Borough Bridge",
+   "minX": 327.747,
+   "minY": 988.736,
+   "maxX": 387.346,
+   "maxY": 1033.94
+  },
+  {
+   "id": "ZBRI4",
+   "key": "BREBB",
+   "name": "East Borough Bridge",
+   "minX": 387.346,
+   "minY": 988.736,
+   "maxX": 446.945,
+   "maxY": 1033.94
+  },
+  {
+   "id": "ZBRI5",
+   "key": "BREBB",
+   "name": "East Borough Bridge",
+   "minX": 519.495,
+   "minY": 1188.17,
+   "maxX": 580.557,
+   "maxY": 1285.97
+  },
+  {
+   "id": "ZBRI5",
+   "key": "BREBB",
+   "name": "East Borough Bridge",
+   "minX": 519.495,
+   "minY": 1140.18,
+   "maxX": 580.557,
+   "maxY": 1188.17
+  },
+  {
+   "id": "ZBRI6",
+   "key": "BRDBB",
+   "name": "Dukes Bay Bridge",
+   "minX": 1402.81,
+   "minY": 1115.06,
+   "maxX": 1426.68,
+   "maxY": 1338.76
+  },
+  {
+   "id": "ZBRI6",
+   "key": "BRDBB",
+   "name": "Dukes Bay Bridge",
+   "minX": 1402.81,
+   "minY": 1338.76,
+   "maxX": 1426.68,
+   "maxY": 1552.76
+  },
+  {
+   "id": "ZBRI7",
+   "key": "NOWOB",
+   "name": "Northwood Heights Bridge",
+   "minX": 9.72626,
+   "minY": 1626.81,
+   "maxX": 88.1827,
+   "maxY": 1721.81
+  },
+  {
+   "id": "ZBRI7",
+   "key": "NOWOB",
+   "name": "Northwood Heights Bridge",
+   "minX": 88.1827,
+   "minY": 1670.14,
+   "maxX": 166.639,
+   "maxY": 1765.14
+  },
+  {
+   "id": "ZBRI7",
+   "key": "NOWOB",
+   "name": "Northwood Heights Bridge",
+   "minX": 166.639,
+   "minY": 1718.71,
+   "maxX": 192.618,
+   "maxY": 1798.71
+  },
+  {
+   "id": "ZBRI8",
+   "key": "HIBRG",
+   "name": "Hickey Bridge",
+   "minX": -753.262,
+   "minY": 1151.04,
+   "maxX": -738.262,
+   "maxY": 1183.24
+  },
+  {
+   "id": "ZBRI8",
+   "key": "HIBRG",
+   "name": "Hickey Bridge",
+   "minX": -738.262,
+   "minY": 1151.04,
+   "maxX": -702.852,
+   "maxY": 1183.24
+  },
+  {
+   "id": "ZBRI8",
+   "key": "HIBRG",
+   "name": "Hickey Bridge",
+   "minX": -702.852,
+   "minY": 1151.04,
+   "maxX": -663.503,
+   "maxY": 1183.24
+  },
+  {
+   "id": "ZBRI3",
+   "key": "BREBB",
+   "name": "East Borough Bridge",
+   "minX": 706.969,
+   "minY": 599.436,
+   "maxX": 795.605,
+   "maxY": 649.391
+  },
+  {
+   "id": "ZBRI3",
+   "key": "BREBB",
+   "name": "East Borough Bridge",
+   "minX": 795.605,
+   "minY": 599.436,
+   "maxX": 974.815,
+   "maxY": 649.391
+  },
+  {
+   "id": "ZFIEPR6",
+   "key": "FIREP",
+   "name": "Firefly Projects",
+   "minX": 1445.28,
+   "minY": -580.431,
+   "maxX": 1563.78,
+   "maxY": -280.181
+  },
+  {
+   "id": "Znort4",
+   "key": "NORWO",
+   "name": "Northwood",
+   "minX": -165.606,
+   "minY": 1754.75,
+   "maxX": -45.7938,
+   "maxY": 1810.74
+  },
+  {
+   "id": "Znort5",
+   "key": "NORWO",
+   "name": "Northwood",
+   "minX": -578.528,
+   "minY": 1610.15,
+   "maxX": -510.167,
+   "maxY": 1817.15
+  },
+  {
+   "id": "Zcgci3",
+   "key": "CASGC",
+   "name": "Castle Garden City",
+   "minX": -773.867,
+   "minY": -285.868,
+   "maxX": -691.208,
+   "maxY": -139.945
+  },
+  {
+   "id": "ZSTAR",
+   "key": "STARJ",
+   "name": "Star Junction",
+   "minX": -381.711,
+   "minY": 148.235,
+   "maxX": -31.3146,
+   "maxY": 609.361
+  },
+  {
+   "id": "ZBOO1",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -689.991,
+   "minY": 304.602,
+   "maxX": -473.805,
+   "maxY": 361.597
+  },
+  {
+   "id": "ZBOO2",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -665.589,
+   "minY": 361.597,
+   "maxX": -575.964,
+   "maxY": 438.883
+  },
+  {
+   "id": "ZBOO3",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -661.13,
+   "minY": 438.883,
+   "maxX": -604.33,
+   "maxY": 509.597
+  },
+  {
+   "id": "ZBOO4",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -643.152,
+   "minY": 509.597,
+   "maxX": -604.33,
+   "maxY": 609.361
+  },
+  {
+   "id": "ZBOO5",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -661.13,
+   "minY": 509.597,
+   "maxX": -643.152,
+   "maxY": 609.361
+  },
+  {
+   "id": "ZBOO6",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -679.219,
+   "minY": 609.361,
+   "maxX": -643.152,
+   "maxY": 745.696
+  },
+  {
+   "id": "ZBOO7",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -643.152,
+   "minY": 609.361,
+   "maxX": -604.33,
+   "maxY": 745.696
+  },
+  {
+   "id": "ZBOO8",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -679.219,
+   "minY": 745.696,
+   "maxX": -615.633,
+   "maxY": 807.647
+  },
+  {
+   "id": "ZBOO9",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -803.662,
+   "minY": 754.7,
+   "maxX": -745.72,
+   "maxY": 802.42
+  },
+  {
+   "id": "ZBOO10",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -745.72,
+   "minY": 746.353,
+   "maxX": -679.219,
+   "maxY": 811.101
+  },
+  {
+   "id": "ZBOO11",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -689.991,
+   "minY": 304.602,
+   "maxX": -473.805,
+   "maxY": 361.597
+  },
+  {
+   "id": "ZBOO12",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -665.589,
+   "minY": 361.597,
+   "maxX": -575.964,
+   "maxY": 438.883
+  },
+  {
+   "id": "ZBOO13",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -661.13,
+   "minY": 438.883,
+   "maxX": -604.33,
+   "maxY": 509.597
+  },
+  {
+   "id": "ZBOO14",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -643.152,
+   "minY": 509.597,
+   "maxX": -604.33,
+   "maxY": 609.361
+  },
+  {
+   "id": "ZBOO15",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -661.13,
+   "minY": 509.597,
+   "maxX": -643.152,
+   "maxY": 609.361
+  },
+  {
+   "id": "ZBOO16",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -679.219,
+   "minY": 609.361,
+   "maxX": -643.152,
+   "maxY": 745.696
+  },
+  {
+   "id": "ZBOO17",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -643.152,
+   "minY": 609.361,
+   "maxX": -604.33,
+   "maxY": 745.696
+  },
+  {
+   "id": "ZBOO18",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -679.219,
+   "minY": 745.696,
+   "maxX": -615.633,
+   "maxY": 807.647
+  },
+  {
+   "id": "ZBOO19",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -803.662,
+   "minY": 754.7,
+   "maxX": -745.72,
+   "maxY": 802.42
+  },
+  {
+   "id": "ZBOO20",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -745.72,
+   "minY": 746.353,
+   "maxX": -679.219,
+   "maxY": 811.101
+  },
+  {
+   "id": "ZBOO21",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -861.604,
+   "minY": 754.7,
+   "maxX": -803.662,
+   "maxY": 802.42
+  },
+  {
+   "id": "ZBOO22",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -861.604,
+   "minY": 754.7,
+   "maxX": -803.662,
+   "maxY": 802.42
+  },
+  {
+   "id": "ZBOO23",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -919.546,
+   "minY": 754.7,
+   "maxX": -861.604,
+   "maxY": 802.42
+  },
+  {
+   "id": "ZBOO24",
+   "key": "BOTU",
+   "name": "Booth Tunnel",
+   "minX": -919.546,
+   "minY": 754.7,
+   "maxX": -861.604,
+   "maxY": 802.42
+  },
+  {
+   "id": "Zacti1",
+   "key": "ACTIP",
+   "name": "Acter Industrial Park",
+   "minX": -933.339,
+   "minY": -479.583,
+   "maxX": -872.306,
+   "maxY": -261.129
+  },
+  {
+   "id": "ZBRI1",
+   "key": "BRBRO",
+   "name": "Broker Bridge",
+   "minX": 567.091,
+   "minY": -441.118,
+   "maxX": 650.385,
+   "maxY": -368.603
+  },
+  {
+   "id": "ZBRI2",
+   "key": "BRALG",
+   "name": "Algonquin Bridge",
+   "minX": 267.099,
+   "minY": 218.067,
+   "maxX": 345.646,
+   "maxY": 306.367
+  },
+  {
+   "id": "ZBRI2",
+   "key": "BRALG",
+   "name": "Algonquin Bridge",
+   "minX": 660.374,
+   "minY": 226.353,
+   "maxX": 720.266,
+   "maxY": 321.351
+  },
+  {
+   "id": "ZBRI2",
+   "key": "BRALG",
+   "name": "Algonquin Bridge",
+   "minX": 579.713,
+   "minY": 214.313,
+   "maxX": 660.374,
+   "maxY": 311.629
+  },
+  {
+   "id": "ZBRI4",
+   "key": "BREBB",
+   "name": "East Borough Bridge",
+   "minX": 214.634,
+   "minY": 988.736,
+   "maxX": 327.747,
+   "maxY": 1033.94
+  },
+  {
+   "id": "ZPENN1",
+   "key": "ALSCF",
+   "name": "ALSCF",
+   "minX": -1145.72,
+   "minY": -437.839,
+   "maxX": -939.863,
+   "maxY": -319.704
+  },
+  {
+   "id": "ZPENN2",
+   "key": "ALSCF",
+   "name": "ALSCF",
+   "minX": -1184.94,
+   "minY": -500.289,
+   "maxX": -1026.25,
+   "maxY": -437.883
+  },
+  {
+   "id": "ZPENN3",
+   "key": "ALSCF",
+   "name": "ALSCF",
+   "minX": -1026.25,
+   "minY": -460.589,
+   "maxX": -933.339,
+   "maxY": -437.883
+  },
+  {
+   "id": "ZPENN5",
+   "key": "ALSCF",
+   "name": "ALSCF",
+   "minX": -933.339,
+   "minY": -460.489,
+   "maxX": -896.439,
+   "maxY": -348.449
+  },
+  {
+   "id": "ZPENN4",
+   "key": "ALSCF",
+   "name": "ALSCF",
+   "minX": -939.863,
+   "minY": -437.839,
+   "maxX": -933.339,
+   "maxY": -348.449
+  },
+  {
+   "id": "ZBRI1",
+   "key": "BRBRO",
+   "name": "Broker Bridge",
+   "minX": 401.667,
+   "minY": -425.325,
+   "maxX": 490.904,
+   "maxY": -390.211
+  },
+  {
+   "id": "ZBRI1",
+   "key": "BRBRO",
+   "name": "Broker Bridge",
+   "minX": 490.904,
+   "minY": -441.118,
+   "maxX": 567.091,
+   "maxY": -407.903
+  },
+  {
+   "id": "Zald3",
+   "key": "ALDCI",
+   "name": "Alderney City",
+   "minX": -1648.23,
+   "minY": 1029.8,
+   "maxX": -1481.63,
+   "maxY": 1147.54
+  },
+  {
+   "id": "Zleft2",
+   "key": "LEFWO",
+   "name": "Leftwood",
+   "minX": -1601.43,
+   "minY": 1147.54,
+   "maxX": -1454.47,
+   "maxY": 1417.7
+  },
+  {
+   "id": "Zwest1",
+   "key": "WESDY",
+   "name": "Westdyke",
+   "minX": -1563.42,
+   "minY": 1417.7,
+   "maxX": -711.262,
+   "maxY": 1954.73
+  },
+  {
+   "id": "ZLEAP",
+   "key": "LEAPE",
+   "name": "Leaper's Bridge",
+   "minX": 343.176,
+   "minY": -66.7263,
+   "maxX": 406.158,
+   "maxY": -36.926
+  },
+  {
+   "id": "ZBOULE1",
+   "key": "BOULE",
+   "name": "Boulevard",
+   "minX": 192.618,
+   "minY": 1743.38,
+   "maxX": 515.618,
+   "maxY": 1818.99
+  },
+  {
+   "id": "ZFORT",
+   "key": "FORSI",
+   "name": "Fortside",
+   "minX": 192.618,
+   "minY": 1516.68,
+   "maxX": 676.386,
+   "maxY": 1743.38
+  },
+  {
+   "id": "ZBRI2",
+   "key": "BRALG",
+   "name": "Algonquin Bridge",
+   "minX": 809.208,
+   "minY": 217.798,
+   "maxX": 826.52,
+   "maxY": 307.377
+  },
+  {
+   "id": "Zcgar4",
+   "key": "CASGR",
+   "name": "Castle Gardens",
+   "minX": -304.118,
+   "minY": -912.537,
+   "maxX": 304.217,
+   "maxY": -773.537
+  },
+  {
+   "id": "Zcgar2",
+   "key": "CASGR",
+   "name": "Castle Gardens",
+   "minX": -60.9152,
+   "minY": -1023.73,
+   "maxX": 304.217,
+   "maxY": -912.537
+  },
+  {
+   "id": "Zcgar1",
+   "key": "CASGR",
+   "name": "Castle Gardens",
+   "minX": -304.118,
+   "minY": -1065.73,
+   "maxX": -60.9152,
+   "maxY": -912.537
+  }
+ ]
+}
