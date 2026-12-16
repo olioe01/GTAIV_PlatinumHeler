@@ -1,0 +1,20 @@
+@echo off
+chcp 65001 >nul
+title GTA IV Liberty City 100%% - szerver (ezt az ablakot bezarva leall)
+set URL=http://localhost:5173/
+rem health check on 127.0.0.1: PowerShell's "localhost" tries IPv6 first and hangs against WSL
+set CHECK=http://127.0.0.1:5173/
+
+rem Already running? Then just open the browser.
+powershell -NoProfile -Command "try { Invoke-WebRequest -UseBasicParsing '%CHECK%' -TimeoutSec 2 | Out-Null; exit 0 } catch { exit 1 }"
+if not errorlevel 1 (
+  start "" "%URL%"
+  exit /b 0
+)
+
+rem Open the browser as soon as the dev server answers (max ~2 minutes, first start may run npm install).
+start "" /b powershell -NoProfile -WindowStyle Hidden -Command "for ($i = 0; $i -lt 240; $i++) { try { Invoke-WebRequest -UseBasicParsing '%CHECK%' -TimeoutSec 2 | Out-Null; Start-Process '%URL%'; break } catch { Start-Sleep -Milliseconds 500 } }"
+
+echo A terkep szervere fut. Ezt az ablakot bezarva leall.
+wsl.exe -d __DISTRO__ --cd "__PROJECT__" -- bash -lc "[ -d node_modules ] || npm install --no-audit --no-fund; GTAIV_NO_OPEN=1 npm run dev"
+if errorlevel 1 pause

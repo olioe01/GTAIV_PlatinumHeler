@@ -12,7 +12,8 @@
     "test": "node --test tests/core.test.mjs",
     "predev": "node scripts/fetch-map.mjs",
     "prebuild": "node scripts/fetch-map.mjs",
-    "map": "node scripts/fetch-map.mjs --force"
+    "map": "node scripts/fetch-map.mjs --force",
+    "shortcut": "bash launcher/install-desktop-shortcut.sh"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

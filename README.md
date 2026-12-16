@@ -17,10 +17,26 @@ npm run dev          # http://localhost:5173
 Az `npm run dev` első indításkor automatikusan letölti a Liberty City térképet a `whampson/pigeon-locator` repóból (`Map_Blue_3072x2304.jpg`, rögzített commit) a `public/map/liberty-city.jpg` helyre. Erre a képre a pigeon-locator világ→pixel transzformációja pontos, **kalibrálni nem kell**.
 Ha saját képet akarsz, tedd a helyére: ha a fájl már létezik, nem írja felül. A kalibráló mód csak saját képhez kell. Az `npm run map` paranccsal újratöltheted az alap térképet.
 
+### Asztali ikon (Windows + WSL)
+
+```bash
+npm run shortcut
+```
+
+Létrehozza az asztalon a **GTA IV térkép** parancsikont (saját pin-ikonnal). Az indítófájl a `%LOCALAPPDATA%\GTAIV-Map\start.bat` helyre kerül.
+Dupla kattintásra:
+
+- minimalizált ablakban elindítja a szervert WSL-ben (első indításkor szükség esetén lefut az `npm install`);
+- amint a szerver válaszol, megnyitja a `http://localhost:5173/` címet az alapértelmezett böngészőben;
+- ha a szerver már fut, csak a böngészőt nyitja meg.
+
+A leállításhoz zárd be a tálcán lévő „GTA IV … szerver” ablakot. Ha a projektmappa máshová kerül, futtasd újra az `npm run shortcut` parancsot.
+
 Egyéb parancsok:
 
 | parancs | mit csinál |
 |---|---|
+| `npm run shortcut` | asztali parancsikon létrehozása (Windows, WSL-ből futtatva) |
 | `npm run map` | (újra)letölti az alap térképképet |
 | `npm run collect` | újra kigyűjti a markereket (klónozza a forrásrepókat a `scripts/.cache`-be) → `public/data/markers.json`, `public/data/zones.json` |
 | `node scripts/collect.mjs --offline` | ugyanez a meglévő cache-ből |
@@ -129,6 +145,7 @@ src/transform.ts           affin illesztés (legkisebb négyzetek), inverz, pige
 src/savegame.ts            SGTA4 parser
 src/icons.ts               saját SVG pin + ikonok
 tests/core.test.mjs        tesztek
+launcher/                  Windows asztali indító (ikon, start.bat sablon, telepítő)
 ```
 
 ## Licencek / köszönet
